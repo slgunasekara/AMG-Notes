@@ -1087,7 +1087,22 @@
               "id": "hdse-semester-3-amd-advanced-mobile-application",
               "label": "AMD (Advanced Mobile Application)",
               "locked": false,
-              "resources": [],
+              "resources": [
+                {
+                  "id": "xmwjfypgbwgbn2",
+                  "t": "AMD Full Note",
+                  "u": "https://docs.google.com/document/d/14DN04O5yFH_c1O-pR5aIouFR-yBJmlg8BD7KcJO4XKc/edit?tab=t.0#heading=h.f25mcvytke7j",
+                  "i": "link",
+                  "visible": true
+                },
+                {
+                  "id": "xmwjfzfv60aurs",
+                  "t": "AMD Viva",
+                  "u": "https://docs.google.com/document/d/1XjfikzUAVsjwmqc0MTVJQVUniLwqhHC8DlDRL7hjwbA/edit?tab=t.0",
+                  "i": "link",
+                  "visible": true
+                }
+              ],
               "pdfs": [
                 {
                   "id": "xmwaamfli9n47v",
