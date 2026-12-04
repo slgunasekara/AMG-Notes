@@ -1134,7 +1134,15 @@
                   "visible": true
                 }
               ],
-              "pdfs": [],
+              "pdfs": [
+                {
+                  "id": "xmx8p2ujpatx1d",
+                  "t": "SA Day 01",
+                  "u": "https://app.notion.com/p/AD2-75-76-42c32568c7b780159da8fffd13b4f5f6",
+                  "i": "drive",
+                  "visible": true
+                }
+              ],
               "repos": []
             }
           ]
