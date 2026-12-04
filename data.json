@@ -1120,6 +1120,22 @@
                 }
               ],
               "repos": []
+            },
+            {
+              "id": "hdse-semester-3-software-architecture-2-microservices",
+              "label": "Software Architecture 2 (MicroServices)",
+              "locked": false,
+              "resources": [
+                {
+                  "id": "xmx8i5ajrwnn66",
+                  "t": "Software Architecture 2 ( MicroServices ) Full Note",
+                  "u": "https://docs.google.com/document/d/1hjJMcBbZFAM5yYUfbOc2vKFsruq9UU6B0yld4Hy9d6A/edit?tab=t.0",
+                  "i": "link",
+                  "visible": true
+                }
+              ],
+              "pdfs": [],
+              "repos": []
             }
           ]
         }
